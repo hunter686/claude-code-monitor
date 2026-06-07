@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "Agent Dashboard for Claude Code"
+type: software
+authors:
+  - name: "hunter686"
+abstract: "Real-time dashboard for tracking Claude Code agent activity."
+repository-code: "https://github.com/hunter686/claude-code-monitor"
+url: "https://github.com/hunter686/claude-code-monitor"
+version: "1.0.0"
+license: "MIT"
+keywords:
+  - "claude"
+  - "agent"
+  - "dashboard"
+  - "monitoring"
+  - "websocket"
+  - "sqlite"

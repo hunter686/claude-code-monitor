@@ -57,14 +57,6 @@ coverage/
 .tmp/
 .temp/
 
-# Local AI assistant workspace files
-.claude/
-.codex/
-.agents/
-.superpowers/
-.claude-plugin/
-AGENTS.md
-CLAUDE.md
 
 # Local knowledge graph / graphify outputs
 graphify-out/

@@ -82,7 +82,7 @@ A professional dashboard to track and visualize your Claude Code agent sessions,
 - [License](#license)
 
 
-This personal project is based on [`hoangsonww/Claude-Code-Agent-Monitor`](https://github.com/hoangsonww/Claude-Code-Agent-Monitor), originally released under the MIT License.
+This repository is a personal continuation of [`hoangsonww/Claude-Code-Agent-Monitor`](https://github.com/hoangsonww/Claude-Code-Agent-Monitor). It was imported as a clean standalone repository rather than created with GitHub's fork workflow, so the public history starts from this customized project state while preserving attribution to the original MIT-licensed project.
 
 ---
 
